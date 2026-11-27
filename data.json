@@ -28,10 +28,10 @@
     {
       "hash": "b4e91a",
       "title": "Virtual Biobank — 3D Specimen Digitization",
-      "description": "A 3D walkthrough of digitized insect specimens, built with JavaScript and A-Frame on a C#/.NET and PostgreSQL back end. Specimens are captured via photogrammetry and organized with metadata templates and taxonomy standards.",
+      "description": "A 3D walkthrough and map of digitized insect specimens. I built the A-Frame 3D museum pages and the Leaflet map front ends; the ASP.NET Core and PostgreSQL back end is a team effort. Specimens are captured via photogrammetry and organized with metadata templates and taxonomy standards.",
       "repo": "",
       "live": "",
-      "tags": ["A-Frame", "Photogrammetry", "C#/.NET", "PostgreSQL"]
+      "tags": ["A-Frame", "Leaflet", "Photogrammetry", "ASP.NET Core", "PostgreSQL"]
     },
     {
       "hash": "c7d204",
@@ -62,6 +62,8 @@
         "items": [
           { "name": "JavaScript", "level": "daily" },
           { "name": "HTML / CSS", "level": "daily" },
+          { "name": "Bootstrap", "level": "comfortable" },
+          { "name": "Leaflet (Web Maps)", "level": "comfortable" },
           { "name": "PHP", "level": "comfortable" },
           { "name": "C# / .NET", "level": "comfortable" },
           { "name": "SQL / PostgreSQL", "level": "comfortable" },
@@ -80,6 +82,13 @@
         "title": "Hardware & Embedded",
         "items": [
           { "name": "ESP32 Microcontroller", "level": "comfortable" }
+        ]
+      },
+      {
+        "title": "Design",
+        "items": [
+          { "name": "Figma", "level": "comfortable" },
+          { "name": "Canva", "level": "daily" }
         ]
       },
       {
